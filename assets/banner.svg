@@ -3,7 +3,19 @@
      width="800"
      height="280"
      viewBox="0 0 800 280">
+    <defs>
+        <pattern id="scanlines"
+             width="4"
+             height="4"
+             patternUnits="userSpaceOnUse">
 
+            <rect width="4"
+              height="1"
+              fill="#FFFFFF"
+              opacity="0.04"/>
+
+        </pattern>
+    </defs>
     <!-- Background -->
     <rect width="800" height="280" fill="#080E0B"/>
 
@@ -65,5 +77,7 @@
           text-anchor="middle">
         ▶ GAME START
     </text>
-
+    <rect width="800"
+      height="280"
+      fill="url(#scanlines)"/>
 </svg>
