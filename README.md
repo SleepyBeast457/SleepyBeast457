@@ -1,16 +1,25 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**SleepyBeast457/SleepyBeast457** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# SLEEPYBEAST457
 
-Here are some ideas to get you started:
+### PLAYER 01 — KISHOR KUMAR BARUAH
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+`DEVELOPER` | `RESEARCHER` | `BUILDER`
+
+</div>
+
+---
+
+## 🕹️ Player Profile
+
+## 🎒 Skill Inventory
+
+## ⚔️ Active Quests
+
+## 👾 Completed Missions
+
+## 🏆 Achievements Unlocked
+
+## 📊 Player Statistics
+
+## 🌐 Multiplayer
