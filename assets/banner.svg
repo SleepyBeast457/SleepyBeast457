@@ -83,12 +83,20 @@
           stroke-width="2"/>
 
     <text x="400" y="230"
-          fill="#39FF14"
-          font-family="monospace"
-          font-size="17"
-          text-anchor="middle">
-        ▶ GAME START
+        fill="#39FF14"
+        font-family="monospace"
+        font-size="17"
+        text-anchor="middle">
+
+        ▶ PRESS START
+
+        <animate attributeName="opacity"
+                values="1;0.1;1"
+                dur="1.5s"
+                repeatCount="indefinite"/>
+
     </text>
+    
     <rect width="800"
       height="280"
       fill="url(#scanlines)"/>
