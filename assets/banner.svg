@@ -37,13 +37,56 @@
         <rect x="25" y="37" width="8" height="8"/>
     </g>
 
-    <!-- Pixel stars -->
-    <g fill="#FFD866">
+    
+    <!-- Animated pixel stars -->
+<g fill="#FFD866">
+
+    <g>
         <rect x="100" y="70" width="4" height="4"/>
-        <rect x="180" y="210" width="4" height="4"/>
-        <rect x="650" y="65" width="4" height="4"/>
-        <rect x="700" y="190" width="4" height="4"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0s" repeatCount="indefinite"/>
     </g>
+
+    <g>
+        <rect x="650" y="65" width="4" height="4"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+        <rect x="720" y="150" width="3" height="3"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+        <rect x="180" y="210" width="4" height="4"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+        <rect x="700" y="190" width="4" height="4"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+        <rect x="260" y="95" width="3" height="3"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="0.7s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+        <rect x="145" y="155" width="4" height="4"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="1.4s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+        <rect x="590" y="95" width="3" height="3"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="1.4s" repeatCount="indefinite"/>
+    </g>
+
+    <g>
+        <rect x="520" y="205" width="5" height="5"/>
+        <animate attributeName="opacity" values="1;0.5;1" dur="2s" begin="1.4s" repeatCount="indefinite"/>
+    </g>
+
+</g>
 
     <!-- Retro border -->
     <rect x="12" y="12"
