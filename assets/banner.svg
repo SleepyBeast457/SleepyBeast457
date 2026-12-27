@@ -30,6 +30,21 @@
     <!-- Background -->
     <rect width="800" height="280" fill="#080E0B"/>
 
+    <!-- Top left pixel decoration -->
+    <g fill="#39FF14">
+        <rect x="25" y="25" width="8" height="8"/>
+        <rect x="37" y="25" width="8" height="8"/>
+        <rect x="25" y="37" width="8" height="8"/>
+    </g>
+
+    <!-- Pixel stars -->
+    <g fill="#FFD866">
+        <rect x="100" y="70" width="4" height="4"/>
+        <rect x="180" y="210" width="4" height="4"/>
+        <rect x="650" y="65" width="4" height="4"/>
+        <rect x="700" y="190" width="4" height="4"/>
+    </g>
+
     <!-- Retro border -->
     <rect x="12" y="12"
           width="776" height="256"
@@ -96,7 +111,7 @@
                 repeatCount="indefinite"/>
 
     </text>
-    
+
     <rect width="800"
       height="280"
       fill="url(#scanlines)"/>
