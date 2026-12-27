@@ -53,6 +53,35 @@ Current Quest: 3D Gaussian Splatting
 
 ## 🎒 Skill Inventory
 
+### `01 // PROGRAMMING & QUERY LANGUAGES`
+
+![Python](https://img.shields.io/badge/Python-14251A?style=for-the-badge&logo=python&logoColor=39FF14)
+![Java](https://img.shields.io/badge/Java-14251A?style=for-the-badge)
+![SQL](https://img.shields.io/badge/SQL-14251A?style=for-the-badge)
+
+### `02 // AI & MACHINE LEARNING`
+
+![PyTorch](https://img.shields.io/badge/PyTorch-14251A?style=for-the-badge&logo=pytorch&logoColor=00D9FF)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-14251A?style=for-the-badge&logo=scikitlearn&logoColor=00D9FF)
+![NumPy](https://img.shields.io/badge/NumPy-14251A?style=for-the-badge&logo=numpy&logoColor=00D9FF)
+![Pandas](https://img.shields.io/badge/Pandas-14251A?style=for-the-badge&logo=pandas&logoColor=00D9FF)
+
+### `03 // DEVELOPMENT ENVIRONMENT`
+
+![Git](https://img.shields.io/badge/Git-14251A?style=for-the-badge&logo=git&logoColor=FFD866)
+![GitHub](https://img.shields.io/badge/GitHub-14251A?style=for-the-badge&logo=github&logoColor=FFD866)
+![Linux](https://img.shields.io/badge/Linux-14251A?style=for-the-badge&logo=linux&logoColor=FFD866)
+![VS Code](https://img.shields.io/badge/VS_Code-14251A?style=for-the-badge)
+![Anaconda](https://img.shields.io/badge/Anaconda-14251A?style=for-the-badge&logo=anaconda&logoColor=FFD866)
+
+### `04 // DOCUMENTATION & RESEARCH`
+
+![LaTeX](https://img.shields.io/badge/LaTeX-14251A?style=for-the-badge&logo=latex&logoColor=39FF14)
+
+> 🟢 INVENTORY LOADED // CONSTANTLY UPGRADING...
+
+---
+
 ## ⚔️ Active Quests
 
 ## 👾 Completed Missions
