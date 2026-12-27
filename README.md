@@ -4,6 +4,10 @@
        width="100%"
        alt="Retro developer profile banner"/>
 
+<img src="./assets/intro.svg"
+         width="100%"
+         alt="Animated boot sequence"/>
+
 </div>
 
 ---

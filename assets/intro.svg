@@ -1,0 +1,93 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800" height="130"
+     viewBox="0 0 800 130">
+
+    <defs>
+        <!-- Text reveal animation -->
+        <clipPath id="reveal">
+            <rect x="35" y="0"
+                  width="500" height="80">
+
+                <animate
+                    attributeName="width"
+                    values="0;500;500"
+                    keyTimes="0;0.65;1"
+                    dur="6s"
+                    repeatCount="indefinite"/>
+
+            </rect>
+        </clipPath>
+    </defs>
+
+    <!-- Background -->
+    <rect width="800" height="130"
+          fill="#080E0B"/>
+
+    <!-- Outer border -->
+    <rect x="12" y="8"
+          width="776" height="112"
+          fill="none"
+          stroke="#26432E"
+          stroke-width="2"/>
+
+    <!-- Terminal heading -->
+    <text x="35" y="30"
+          font-family="monospace"
+          font-size="14"
+          fill="#FFD866">
+        BIOS v1.0 // BOOT SEQUENCE
+    </text>
+
+    <!-- Blinking status indicator -->
+    <rect x="745" y="20"
+          width="10" height="10"
+          fill="#39FF14">
+
+        <animate
+            attributeName="opacity"
+            values="1;0.1;1"
+            dur="1s"
+            repeatCount="indefinite"/>
+
+    </rect>
+
+    <!-- Animated text -->
+    <text x="35" y="65"
+          font-family="monospace"
+          font-size="22"
+          fill="#39FF14"
+          clip-path="url(#reveal)">
+        &gt; SYSTEM ONLINE. READY TO BUILD.
+    </text>
+
+    <!-- Loading label -->
+    <text x="35" y="95"
+          font-family="monospace"
+          font-size="14"
+          fill="#C9D1D9">
+        LOADING...
+    </text>
+
+    <!-- Loading bar background -->
+    <rect x="135" y="82"
+          width="600" height="18"
+          fill="#14251A"
+          stroke="#39FF14"
+          stroke-width="1"/>
+
+    <!-- Animated loading bar -->
+    <rect x="138" y="85"
+          width="594" height="12"
+          fill="#39FF14">
+
+        <animate
+            attributeName="width"
+            values="0;594;594"
+            keyTimes="0;0.85;1"
+            dur="6s"
+            repeatCount="indefinite"/>
+
+    </rect>
+
+</svg>
