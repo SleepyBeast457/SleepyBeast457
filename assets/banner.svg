@@ -4,8 +4,46 @@
      height="280"
      viewBox="0 0 800 280">
 
+    <defs>
+        <pattern id="scanlines"
+             width="4"
+             height="4"
+             patternUnits="userSpaceOnUse">
+
+            <rect width="4"
+              height="1"
+              fill="#FFFFFF"
+              opacity="0.04"/>
+
+        </pattern>
+        <filter id="neonGlow">
+            <feGaussianBlur stdDeviation="3"
+                    result="glow"/>
+
+            <feMerge>
+                <feMergeNode in="glow"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+
     <!-- Background -->
     <rect width="800" height="280" fill="#080E0B"/>
+
+    <!-- Top left pixel decoration -->
+    <g fill="#39FF14">
+        <rect x="25" y="25" width="8" height="8"/>
+        <rect x="37" y="25" width="8" height="8"/>
+        <rect x="25" y="37" width="8" height="8"/>
+    </g>
+
+    <!-- Pixel stars -->
+    <g fill="#FFD866">
+        <rect x="100" y="70" width="4" height="4"/>
+        <rect x="180" y="210" width="4" height="4"/>
+        <rect x="650" y="65" width="4" height="4"/>
+        <rect x="700" y="190" width="4" height="4"/>
+    </g>
 
     <!-- Retro border -->
     <rect x="12" y="12"
@@ -29,7 +67,8 @@
           font-family="monospace"
           font-weight="bold"
           font-size="46"
-          text-anchor="middle">
+          text-anchor="middle"
+          filter="url(#neonGlow)">
         SLEEPYBEAST457
     </text>
 
@@ -59,11 +98,21 @@
           stroke-width="2"/>
 
     <text x="400" y="230"
-          fill="#39FF14"
-          font-family="monospace"
-          font-size="17"
-          text-anchor="middle">
-        ▶ GAME START
+        fill="#39FF14"
+        font-family="monospace"
+        font-size="17"
+        text-anchor="middle">
+
+        ▶ PRESS START
+
+        <animate attributeName="opacity"
+                values="1;0.1;1"
+                dur="1.5s"
+                repeatCount="indefinite"/>
+
     </text>
 
+    <rect width="800"
+      height="280"
+      fill="url(#scanlines)"/>
 </svg>
