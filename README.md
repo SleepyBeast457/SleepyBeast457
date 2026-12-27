@@ -4,6 +4,10 @@
        width="100%"
        alt="Retro developer profile banner"/>
 
+<img src="./assets/campfire.gif"
+       width="100%"
+       alt="Pixel art campfire animation"/>
+
 <img src="./assets/intro.svg"
          width="100%"
          alt="Animated boot sequence"/>
