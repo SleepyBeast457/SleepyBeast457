@@ -1,10 +1,8 @@
 <div align="center">
 
-# SLEEPYBEAST457
-
-### PLAYER 01 — KISHOR KUMAR BARUAH
-
-`DEVELOPER` | `BUILDER`
+<img src="./assets/banner.svg"
+       width="100%"
+       alt="Retro developer profile banner"/>
 
 </div>
 

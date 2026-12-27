@@ -1,0 +1,69 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="800"
+     height="280"
+     viewBox="0 0 800 280">
+
+    <!-- Background -->
+    <rect width="800" height="280" fill="#080E0B"/>
+
+    <!-- Retro border -->
+    <rect x="12" y="12"
+          width="776" height="256"
+          fill="none"
+          stroke="#39FF14"
+          stroke-width="2"/>
+
+    <!-- Player label -->
+    <text x="400" y="55"
+          fill="#FFD866"
+          font-family="monospace"
+          font-size="18"
+          text-anchor="middle">
+        PLAYER 01
+    </text>
+
+    <!-- Username -->
+    <text x="400" y="115"
+          fill="#39FF14"
+          font-family="monospace"
+          font-weight="bold"
+          font-size="46"
+          text-anchor="middle">
+        SLEEPYBEAST457
+    </text>
+
+    <!-- Full name -->
+    <text x="400" y="150"
+          fill="#C9D1D9"
+          font-family="monospace"
+          font-size="21"
+          text-anchor="middle">
+        KISHOR KUMAR BARUAH
+    </text>
+
+    <!-- Description -->
+    <text x="400" y="185"
+          fill="#00D9FF"
+          font-family="monospace"
+          font-size="16"
+          text-anchor="middle">
+        DEVELOPER / RESEARCHER / BUILDER
+    </text>
+
+    <!-- Game start box -->
+    <rect x="285" y="207"
+          width="230" height="35"
+          fill="none"
+          stroke="#39FF14"
+          stroke-width="2"/>
+
+    <text x="400" y="230"
+          fill="#39FF14"
+          font-family="monospace"
+          font-size="17"
+          text-anchor="middle">
+        ▶ GAME START
+    </text>
+
+</svg>
