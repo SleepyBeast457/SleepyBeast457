@@ -1,17 +1,18 @@
 <div align="center">
+  <img src="./assets/banner.svg" width="100%" alt="Retro developer profile banner"/>
 
-<img src="./assets/banner.svg"
-       width="100%"
-       alt="Retro developer profile banner"/>
+  <a href="https://www.linkedin.com/in/kishor-kumar-baruah/">
+    <img src="./assets/social/linkedin.svg" width="32%" alt="LinkedIn"/>
+  </a>
+  <a href="https://x.com/NotReallyKishor">
+    <img src="./assets/social/twitter.svg" width="32%" alt="X / Twitter"/>
+  </a>
+  <a href="mailto:kishorkumarbaruah457@gmail.com">
+    <img src="./assets/social/email.svg" width="32%" alt="Email"/>
+  </a>
 
-<img src="./assets/campfire.gif"
-       width="97%"
-       alt="Pixel art campfire animation"/>
-
-<img src="./assets/intro.svg"
-         width="100%"
-         alt="Animated boot sequence"/>
-
+  <img src="./assets/campfire.gif" width="97%" alt="Pixel art campfire animation"/>
+  <img src="./assets/intro.svg" width="100%" alt="Animated boot sequence"/>
 </div>
 
 ---
