@@ -108,6 +108,65 @@ of Assam's cultural heritage.
 
 ## 👾 Completed Missions
 
+### `01 ▸ RESEARCH MISSION`
+
+### 🐂 Yak Re-ID
+
+`JUN 2025 — JUL 2025`
+
+Developed a computer vision-based framework for the
+detection, re-identification and tracking of individual
+yaks without relying on traditional RFID tags.
+
+Implemented an end-to-end pipeline using YOLOv11 for
+detection, MobileNetV2 for feature extraction and
+DeepSORT for tracking.
+
+`YOLOv11` `MobileNetV2` `DeepSORT` `Computer Vision`
+
+🏆 **Achievement:** Research published in SN Computer Science.
+
+[▸ View Research Publication](https://doi.org/10.1007/s42979-025-04674-y)
+
+🟢 **STATUS:** RESEARCH PUBLISHED
+
+---
+
+### `02 ▸ COMPUTER VISION MISSION`
+
+### 🚘 Car Damage Detector
+
+`AUG 2025 — DEC 2025`
+
+Developed a computer vision-based instance segmentation
+model for detecting and classifying vehicle damage.
+
+`Computer Vision` `Instance Segmentation` `Deep Learning`
+
+🟢 **STATUS:** COMPLETED
+
+---
+
+### `03 ▸ AUTOMOTIVE SAFETY MISSION`
+
+### 🚗 Car Smart Dooring System
+
+`NOV 2025`
+
+Developed a vehicle safety system that detects
+approaching vehicles from behind and automatically
+locks the car door to prevent dooring collisions.
+
+`Vehicle Detection` `Automation` `Road Safety`
+
+🟢 **STATUS:** COMPLETED
+
+---
+
+> MISSION ARCHIVE ▸ MORE TO BE UNLOCKED...
+
+---
+
 ## 🏆 Achievements Unlocked
 
 ## 📊 Player Statistics
