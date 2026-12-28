@@ -141,7 +141,7 @@ DeepSORT for tracking.
 Developed a computer vision-based instance segmentation
 model for detecting and classifying vehicle damage.
 
-`Computer Vision` `Instance Segmentation` `Deep Learning`
+`Computer Vision` `Instance Segmentation` `Deep Learning` `YOLOv8seg`
 
 🟢 **STATUS:** COMPLETED
 
@@ -157,7 +157,7 @@ Developed a vehicle safety system that detects
 approaching vehicles from behind and automatically
 locks the car door to prevent dooring collisions.
 
-`Vehicle Detection` `Automation` `Road Safety`
+`Object Detection` `IOT` `Computer Vision` `YOLOv8`
 
 🟢 **STATUS:** COMPLETED
 
