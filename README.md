@@ -58,11 +58,13 @@ Current Quest: 3D Gaussian Splatting
 
 ## 🎒 Skill Inventory
 
-### `01 ▸ PROGRAMMING & QUERY LANGUAGES`
+### `01 ▸ PROGRAMMING & DATABASES`
 
 ![Python](./assets/skills/python.svg)
 ![Java](./assets/skills/java.svg)
+![C](./assets/skills/c.svg)
 ![SQL](./assets/skills/sql.svg)
+![MongoDB](./assets/skills/mongodb.svg)
 
 ### `02 ▸ AI & MACHINE LEARNING`
 
@@ -78,10 +80,6 @@ Current Quest: 3D Gaussian Splatting
 ![Linux](./assets/skills/linux.svg)
 ![VS Code](./assets/skills/vs-code.svg)
 ![Anaconda](./assets/skills/anaconda.svg)
-
-### `04 ▸ DOCUMENTATION & RESEARCH`
-
-![LaTeX](./assets/skills/latex.svg)
 
 > 🟢 INVENTORY LOADED ▸ CONSTANTLY UPGRADING...
 
