@@ -7,6 +7,7 @@ from pathlib import Path
 USERNAME = "SleepyBeast457"
 TOKEN = os.environ["GH_TOKEN"]
 
+# GitHub GraphQL query
 query = """
 query($login: String!) {
   user(login: $login) {
@@ -23,17 +24,13 @@ query($login: String!) {
 
       contributionCalendar {
         totalContributions
-        weeks {
-          contributionDays {
-            contributionCount
-          }
-        }
       }
     }
   }
 }
 """
 
+# Send API request
 request = urllib.request.Request(
     "https://api.github.com/graphql",
     data=json.dumps({
@@ -53,6 +50,7 @@ with urllib.request.urlopen(request, timeout=30) as response:
 if result.get("errors"):
     raise RuntimeError(result["errors"])
 
+# Extract statistics
 user = result["data"]["user"]
 activity = user["contributionsCollection"]
 calendar = activity["contributionCalendar"]
@@ -64,13 +62,14 @@ stats = [
     ("CONTRIBUTIONS", calendar["totalContributions"])
 ]
 
+# Initialize SVG
 svg = [
     '<svg xmlns="http://www.w3.org/2000/svg" '
-    'width="800" height="310" viewBox="0 0 800 310">',
+    'width="800" height="210" viewBox="0 0 800 210">',
 
-    '<rect width="800" height="310" fill="#080E0B"/>',
+    '<rect width="800" height="210" fill="#080E0B"/>',
 
-    '<rect x="12" y="12" width="776" height="286" '
+    '<rect x="12" y="12" width="776" height="186" '
     'fill="none" stroke="#26432E"/>',
 
     '<g font-family="monospace">',
@@ -79,6 +78,7 @@ svg = [
     '01 ▸ PERFORMANCE RECORD</text>'
 ]
 
+# Generate statistics cards
 for i, (label, value) in enumerate(stats):
 
     x = 30 + i * 187
@@ -100,63 +100,24 @@ for i, (label, value) in enumerate(stats):
               fill="#39FF14">{value}</text>
     ''')
 
+# Footer
 svg.append('''
-    <text x="30" y="185"
-          font-size="16" fill="#FFD866">
-        02 ▸ ACTIVITY RECORD
-    </text>
-''')
-
-# Contribution heatmap
-colors = [
-    "#14251A",
-    "#0E4429",
-    "#006D32",
-    "#26A641",
-    "#39FF14"
-]
-
-for week_index, week in enumerate(calendar["weeks"]):
-    for day_index, day in enumerate(week["contributionDays"]):
-
-        count = day["contributionCount"]
-
-        if count == 0:
-            level = 0
-        elif count <= 2:
-            level = 1
-        elif count <= 5:
-            level = 2
-        elif count <= 9:
-            level = 3
-        else:
-            level = 4
-
-        x = 30 + week_index * 14
-        y = 200 + day_index * 10
-
-        svg.append(
-            f'<rect x="{x}" y="{y}" '
-            f'width="11" height="8" '
-            f'fill="{colors[level]}"/>'
-        )
-
-svg.append('''
-    <text x="400" y="288"
+    <text x="400" y="180"
           font-size="11"
           text-anchor="middle"
           fill="#39FF14">
-        ACTIVITY LOG ▸ LAST 12 MONTHS
+        ACTIVITY: LAST 12 MONTHS | REPOS: CURRENT
     </text>
 
     </g>
     </svg>
 ''')
 
+# Save generated SVG
 Path("assets").mkdir(exist_ok=True)
 
 Path("assets/stats.svg").write_text(
-    "\n".join(svg),
+    "\\n".join(svg),
     encoding="utf-8"
 )
 
