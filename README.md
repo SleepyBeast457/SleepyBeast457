@@ -23,7 +23,7 @@
 <td width="30%" align="center">
 
 <img src="./assets/player-avatar.webp"
-     width="160"
+     width="800"
      alt="Player Avatar"/>
 
 <br>
