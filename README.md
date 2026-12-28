@@ -169,6 +169,38 @@ locks the car door to prevent dooring collisions.
 
 ## 🏆 Achievements Unlocked
 
+### `01 ▸ PROFESSIONAL EXPERIENCE`
+
+| Achievement            | Description                       | Status |
+| :--------------------- | :-------------------------------- | :----: |
+| 💼 **Industry Intern** | SDE Intern — ADP, 2026            |   ✅   |
+| 🔬 **Research Intern** | Research Intern — ICAR-NRCY, 2025 |   ✅   |
+
+### `02 ▸ RESEARCH & PUBLICATIONS`
+
+| Achievement                 | Description                                                    | Status |
+| :-------------------------- | :------------------------------------------------------------- | :----: |
+| 📜 **Published Researcher** | Co-author of a research paper published in SN Computer Science |   ✅   |
+
+[▸ View Research Publication](https://doi.org/10.1007/s42979-025-04674-y)
+
+### `03 ▸ COMPETITIVE ACHIEVEMENTS`
+
+| Achievement               | Description                          | Status |
+| :------------------------ | :----------------------------------- | :----: |
+| 🏆 **Hackathon Champion** | First Position — Make-A-Thon 2025    |   ✅   |
+| 🥇 **Top 10 Contender**   | TechStorm Innovation Challenge, 2026 |   ✅   |
+
+### `04 ▸ LEADERSHIP & COMMUNITY`
+
+| Achievement | Description            | Status |
+| :---------- | :--------------------- | :----: |
+| 👑 **Lead** | GDGoC Organizer — ADBU |   ✅   |
+
+> 🟡 07 ACHIEVEMENTS UNLOCKED ▸ MORE TO COME...
+
+---
+
 ## 📊 Player Statistics
 
 ## 🌐 Multiplayer
