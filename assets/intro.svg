@@ -1,7 +1,7 @@
 
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="800" height="130"
-     viewBox="0 0 800 130">
+     width="780" height="116"
+     viewBox="10 6 780 116">
 
     <defs>
         <!-- Text reveal animation -->
@@ -26,10 +26,10 @@
 
     <!-- Outer border -->
     <rect x="12" y="8"
-          width="776" height="112"
-          fill="none"
-          stroke="#26432E"
-          stroke-width="2"/>
+            width="776" height="112"
+            fill="none"
+            stroke="#39FF14"
+            stroke-width="2"/>
 
     <!-- Terminal heading -->
     <text x="35" y="30"

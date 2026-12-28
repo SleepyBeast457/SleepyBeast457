@@ -1,8 +1,6 @@
-
 <svg xmlns="http://www.w3.org/2000/svg"
-     width="800"
-     height="280"
-     viewBox="0 0 800 280">
+     width="780" height="180"
+     viewBox="10 10 780 180">
 
     <defs>
         <pattern id="scanlines"
@@ -28,10 +26,10 @@
     </defs>
 
     <!-- Background -->
-    <rect width="800" height="280" fill="#080E0B"/>
+    <rect width="800" height="200" fill="#080E0B"/>
 
     <!-- Static pixel moon -->
-<g transform="translate(640 28)">
+<g transform="translate(700 24)">
     <!-- Moon body -->
     <g fill="#FFD866">
         <rect x="18" y="0" width="6" height="6"/>
@@ -135,7 +133,7 @@
 
     <!-- Retro border -->
     <rect x="12" y="12"
-          width="776" height="256"
+          width="776" height="176"
           fill="none"
           stroke="#39FF14"
           stroke-width="2"/>
