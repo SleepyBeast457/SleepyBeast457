@@ -203,4 +203,14 @@ locks the car door to prevent dooring collisions.
 
 ## 📊 Player Statistics
 
+<div align="center">
+    <img src="./assets/stats.svg"
+         width="100%"
+         alt="GitHub Player Statistics"/>
+</div>
+
+> PLAYER RECORD ▸ AUTOMATICALLY SYNCHRONIZED DAILY
+
+---
+
 ## 🌐 Multiplayer
