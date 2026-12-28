@@ -5,7 +5,7 @@
        alt="Retro developer profile banner"/>
 
 <img src="./assets/campfire.gif"
-       width="100%"
+       width="97%"
        alt="Pixel art campfire animation"/>
 
 <img src="./assets/intro.svg"
