@@ -204,18 +204,15 @@ locks the car door to prevent dooring collisions.
 ## 📊 Player Statistics
 
 <div align="center">
-    <img src="./assets/stats.svg"
-         width="100%"
-         alt="GitHub Player Statistics"/>
-</div>
-       
-## `02 ▸ CONTRIBUTION GAME`
-
-<div align="center">
+  <img src="./assets/stats.svg"
+       width="100%"
+       alt="GitHub Player Statistics"/>
   <img src="https://raw.githubusercontent.com/SleepyBeast457/SleepyBeast457/output/snake.svg"
        width="100%"
-       alt="Animated GitHub contribution snake"/>
+       alt="Animated GitHub contribution game"/>
 </div>
+
+---
 
 ---
 
