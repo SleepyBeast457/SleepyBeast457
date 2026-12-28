@@ -17,7 +17,7 @@
 
 ---
 
-## 🕹️ Player Profile
+## ![Player Profile](./assets/sections/player-profile.svg)
 
 <table>
 <tr>
@@ -56,7 +56,7 @@ Current Quest: 3D Gaussian Splatting
 
 ---
 
-## 🎒 Skill Inventory
+## ![Skill Inventory](./assets/sections/skill-inventory.svg)
 
 ### `01 ▸ PROGRAMMING & DATABASES`
 
@@ -85,9 +85,7 @@ Current Quest: 3D Gaussian Splatting
 
 ---
 
----
-
-## ⚔️ Active Quests
+## ![Active Quests](./assets/sections/active-quests.svg)
 
 ### `01 ▸ MAIN QUEST`
 
@@ -105,7 +103,7 @@ of Assam's cultural heritage.
 
 ---
 
-## 👾 Completed Missions
+## ![Completed Missions](./assets/sections/completed-missions.svg)
 
 ### `01 ▸ RESEARCH MISSION`
 
@@ -166,7 +164,7 @@ locks the car door to prevent dooring collisions.
 
 ---
 
-## 🏆 Achievements Unlocked
+## ![Achievements Unlocked](./assets/sections/achievements.svg)
 
 ### `01 ▸ PROFESSIONAL EXPERIENCE`
 
@@ -200,7 +198,7 @@ locks the car door to prevent dooring collisions.
 
 ---
 
-## 📊 Player Statistics
+## ![Player Statistics](./assets/sections/player-statistics.svg)
 
 <div align="center">
   <img src="./assets/stats.svg"
