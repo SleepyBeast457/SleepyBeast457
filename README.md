@@ -35,7 +35,7 @@
 🟢 SYSTEM ONLINE
 
 </td>
-<td width="70%">
+<td width="100%">
 
 ```yaml
 Name: Kishor Kumar Baruah
