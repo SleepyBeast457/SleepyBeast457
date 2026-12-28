@@ -90,6 +90,22 @@ Current Quest: 3D Gaussian Splatting
 
 ## ⚔️ Active Quests
 
+### `01 ▸ MAIN QUEST`
+
+**🔬 3D Gaussian Splatting**
+
+Exploring photorealistic 3D scene reconstruction using
+3D Gaussian Splatting for the digital preservation
+of Assam's cultural heritage.
+
+`Computer Vision` `PyTorch` `3D Reconstruction`
+
+🟢 **STATUS:** Research in Progress
+
+> QUEST LOG ▸ THE JOURNEY CONTINUES...
+
+---
+
 ## 👾 Completed Missions
 
 ## 🏆 Achievements Unlocked
