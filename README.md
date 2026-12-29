@@ -1,30 +1,30 @@
 <div align="center">
-  <img src="./assets/banner.svg" width="97%" alt="Retro developer profile banner"/>
+  <img src="./assets/banner.svg" width="100%" alt="Retro developer profile banner"/>
 
   <a href="https://www.linkedin.com/in/kishor-kumar-baruah/">
-    <img src="./assets/social/linkedin.svg" width="32%" alt="LinkedIn"/>
+    <img src="./assets/social/linkedin.svg" width="33%" alt="LinkedIn"/>
   </a>
   <a href="https://x.com/NotReallyKishor">
-    <img src="./assets/social/twitter.svg" width="32%" alt="X / Twitter"/>
+    <img src="./assets/social/twitter.svg" width="33%" alt="X / Twitter"/>
   </a>
   <a href="mailto:kishorkumarbaruah457@gmail.com">
-    <img src="./assets/social/email.svg" width="32%" alt="Email"/>
+    <img src="./assets/social/email.svg" width="33%" alt="Email"/>
   </a>
 
-  <img src="./assets/campfire.gif" width="97%" alt="Pixel art campfire animation"/>
-  <img src="./assets/intro.svg" width="97%" alt="Animated boot sequence"/>
+  <img src="./assets/campfire.gif" width="100%" alt="Pixel art campfire animation"/>
+  <img src="./assets/intro.svg" width="100%" alt="Animated boot sequence"/>
 </div>
 
 ---
 
-## ![Player Profile](./assets/sections/player-profile.svg)
+## <img src="./assets/sections/player-profile.svg" width="100%" alt="Player Profile"/>
 
-<table>
+<table width="100%">
 <tr>
-<td width="30%" align="center">
+<td width="30%" align="center" valign="top">
 
 <img src="./assets/player-avatar.webp"
-     width="800"
+     width="200"
      alt="Player Avatar"/>
 
 <br>
@@ -36,7 +36,7 @@
 🟢 SYSTEM ONLINE
 
 </td>
-<td width="100%">
+<td width="100%" valign="top">
 
 ```yaml
 Name: Kishor Kumar Baruah
@@ -56,7 +56,7 @@ Current Quest: 3D Gaussian Splatting
 
 ---
 
-## ![Skill Inventory](./assets/sections/skill-inventory.svg)
+## <img src="./assets/sections/skill-inventory.svg" width="100%" alt="Skill Inventory"/>
 
 ### `01 ▸ PROGRAMMING & DATABASES`
 
@@ -85,7 +85,7 @@ Current Quest: 3D Gaussian Splatting
 
 ---
 
-## ![Active Quests](./assets/sections/active-quests.svg)
+## <img src="./assets/sections/active-quests.svg" width="100%" alt="Active Quests"/>
 
 ### `01 ▸ MAIN QUEST`
 
@@ -103,7 +103,7 @@ of Assam's cultural heritage.
 
 ---
 
-## ![Completed Missions](./assets/sections/completed-missions.svg)
+## <img src="./assets/sections/completed-missions.svg" width="100%" alt="Completed Missions"/>
 
 ### `01 ▸ RESEARCH MISSION`
 
@@ -164,7 +164,7 @@ locks the car door to prevent dooring collisions.
 
 ---
 
-## ![Achievements Unlocked](./assets/sections/achievements.svg)
+## <img src="./assets/sections/achievements.svg" width="100%" alt="Achievements Unlocked"/>
 
 ### `01 ▸ PROFESSIONAL EXPERIENCE`
 
@@ -198,7 +198,7 @@ locks the car door to prevent dooring collisions.
 
 ---
 
-## ![Player Statistics](./assets/sections/player-statistics.svg)
+## <img src="./assets/sections/player-statistics.svg" width="100%" alt="Player Statistics"/>
 
 <div align="center">
   <img src="./assets/stats.svg"
