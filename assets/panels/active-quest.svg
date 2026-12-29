@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="800" height="329"
+     viewBox="0 0 800 329">
+
+    <rect width="800" height="329" fill="#080E0B"/>
+
+    <rect x="1" y="1"
+          width="798" height="327"
+          fill="none" stroke="#39FF14"
+          stroke-width="2"/>
+
+    
+    <text x="26" y="38"
+          font-family="monospace"
+          font-size="18"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#FFD866">QUEST 001 ▸ MAIN STORYLINE</text>
+    
+    <text x="26" y="66"
+          font-family="monospace"
+          font-size="28"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#39FF14">3D Gaussian Splatting</text>
+    
+    <text x="26" y="116"
+          font-family="monospace"
+          font-size="18"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#00D9FF">OBJECTIVE</text>
+    
+    <text x="26" y="144"
+          font-family="monospace"
+          font-size="22"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">Exploring photorealistic 3D scene reconstruction for</text>
+    
+    <text x="26" y="176"
+          font-family="monospace"
+          font-size="22"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">the digital preservation of Assam's cultural heritage.</text>
+    
+    <text x="26" y="220"
+          font-family="monospace"
+          font-size="18"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#00D9FF">EQUIPPED TECHNOLOGIES</text>
+    
+    <text x="26" y="248"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#00D9FF">Computer Vision | PyTorch | 3D Reconstruction</text>
+    
+    <text x="26" y="289"
+          font-family="monospace"
+          font-size="20"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#39FF14">● RESEARCH IN PROGRESS</text>
+    
+
+</svg>

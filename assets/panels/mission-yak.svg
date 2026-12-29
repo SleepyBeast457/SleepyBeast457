@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="800" height="390"
+     viewBox="0 0 800 390">
+
+    <rect width="800" height="390" fill="#080E0B"/>
+
+    <rect x="1" y="1"
+          width="798" height="388"
+          fill="none" stroke="#39FF14"
+          stroke-width="2"/>
+
+    
+    <text x="26" y="38"
+          font-family="monospace"
+          font-size="18"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#FFD866">MISSION 001 ▸ RESEARCH</text>
+    
+    <text x="26" y="66"
+          font-family="monospace"
+          font-size="28"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#39FF14">Yak Re-ID</text>
+    
+    <text x="26" y="104"
+          font-family="monospace"
+          font-size="17"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#FFD866">JUN 2025 - JUL 2025</text>
+    
+    <text x="26" y="143"
+          font-family="monospace"
+          font-size="22"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">Developed a computer vision framework for detecting,</text>
+    
+    <text x="26" y="175"
+          font-family="monospace"
+          font-size="22"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">re-identifying and tracking individual yaks without</text>
+    
+    <text x="26" y="207"
+          font-family="monospace"
+          font-size="22"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">traditional RFID tags.</text>
+    
+    <text x="26" y="251"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#00D9FF">YOLOv11 | MobileNetV2 | DeepSORT</text>
+    
+    <text x="26" y="280"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#00D9FF">Computer Vision | Deep Learning</text>
+    
+    <text x="26" y="321"
+          font-family="monospace"
+          font-size="20"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#39FF14">● RESEARCH PUBLISHED</text>
+    
+    <text x="26" y="351"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#FFD866">SN Computer Science</text>
+    
+
+</svg>

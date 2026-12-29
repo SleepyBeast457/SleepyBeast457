@@ -1,0 +1,172 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="800" height="580"
+     viewBox="0 0 800 580">
+
+    <rect width="800" height="580" fill="#080E0B"/>
+
+    <rect x="1" y="1"
+          width="798" height="578"
+          fill="none" stroke="#39FF14"
+          stroke-width="2"/>
+
+    
+    <rect x="18" y="18"
+          width="764" height="74"
+          fill="#14251A" stroke="#FFD866"/>
+    
+    <text x="35" y="47"
+          font-family="monospace"
+          font-size="21"
+          font-weight="bold"
+          text-anchor="start"
+          fill="#FFD866">INDUSTRY INTERN</text>
+    
+    <text x="35" y="74"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">SDE Intern - ADP, 2026</text>
+    
+    <text x="750" y="47"
+          font-family="monospace"
+          font-size="22"
+          font-weight="bold"
+          text-anchor="end"
+          fill="#39FF14">✓</text>
+    
+    <rect x="18" y="104"
+          width="764" height="74"
+          fill="#14251A" stroke="#FFD866"/>
+    
+    <text x="35" y="133"
+          font-family="monospace"
+          font-size="21"
+          font-weight="bold"
+          text-anchor="start"
+          fill="#FFD866">RESEARCH INTERN</text>
+    
+    <text x="35" y="160"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">Research Intern - ICAR-NRCY, 2025</text>
+    
+    <text x="750" y="133"
+          font-family="monospace"
+          font-size="22"
+          font-weight="bold"
+          text-anchor="end"
+          fill="#39FF14">✓</text>
+    
+    <rect x="18" y="190"
+          width="764" height="74"
+          fill="#14251A" stroke="#FFD866"/>
+    
+    <text x="35" y="219"
+          font-family="monospace"
+          font-size="21"
+          font-weight="bold"
+          text-anchor="start"
+          fill="#FFD866">RESEARCH PUBLICATION</text>
+    
+    <text x="35" y="246"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">Co-author - SN Computer Science</text>
+    
+    <text x="750" y="219"
+          font-family="monospace"
+          font-size="22"
+          font-weight="bold"
+          text-anchor="end"
+          fill="#39FF14">✓</text>
+    
+    <rect x="18" y="276"
+          width="764" height="74"
+          fill="#14251A" stroke="#FFD866"/>
+    
+    <text x="35" y="305"
+          font-family="monospace"
+          font-size="21"
+          font-weight="bold"
+          text-anchor="start"
+          fill="#FFD866">HACKATHON WINNER</text>
+    
+    <text x="35" y="332"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">First Position - Make-A-Thon 2025</text>
+    
+    <text x="750" y="305"
+          font-family="monospace"
+          font-size="22"
+          font-weight="bold"
+          text-anchor="end"
+          fill="#39FF14">✓</text>
+    
+    <rect x="18" y="362"
+          width="764" height="74"
+          fill="#14251A" stroke="#FFD866"/>
+    
+    <text x="35" y="391"
+          font-family="monospace"
+          font-size="21"
+          font-weight="bold"
+          text-anchor="start"
+          fill="#FFD866">TOP 10 CONTENDER</text>
+    
+    <text x="35" y="418"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">TechStorm Innovation Challenge, 2026</text>
+    
+    <text x="750" y="391"
+          font-family="monospace"
+          font-size="22"
+          font-weight="bold"
+          text-anchor="end"
+          fill="#39FF14">✓</text>
+    
+    <rect x="18" y="448"
+          width="764" height="74"
+          fill="#14251A" stroke="#FFD866"/>
+    
+    <text x="35" y="477"
+          font-family="monospace"
+          font-size="21"
+          font-weight="bold"
+          text-anchor="start"
+          fill="#FFD866">LEADERSHIP</text>
+    
+    <text x="35" y="504"
+          font-family="monospace"
+          font-size="19"
+          font-weight="normal"
+          text-anchor="start"
+          fill="#F0F6FC">GDGoC Organizer - ADBU</text>
+    
+    <text x="750" y="477"
+          font-family="monospace"
+          font-size="22"
+          font-weight="bold"
+          text-anchor="end"
+          fill="#39FF14">✓</text>
+    
+    <text x="400" y="558"
+          font-family="monospace"
+          font-size="16"
+          font-weight="normal"
+          text-anchor="middle"
+          fill="#39FF14">06 ACHIEVEMENTS UNLOCKED ▸ MORE TO COME</text>
+    
+
+</svg>
