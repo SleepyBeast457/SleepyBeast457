@@ -37,14 +37,14 @@
           font-size="22"
           font-weight="normal"
           text-anchor="start"
-          fill="#F0F6FC">Exploring photorealistic 3D scene reconstruction for</text>
+          fill="#F0F6FC">Developing an improved Photo-Realistic 3D Reconstruction</text>
     
     <text x="26" y="176"
           font-family="monospace"
           font-size="22"
           font-weight="normal"
           text-anchor="start"
-          fill="#F0F6FC">the digital preservation of Assam's cultural heritage.</text>
+          fill="#F0F6FC">method using 3D Gaussian Splatting</text>
     
     <text x="26" y="220"
           font-family="monospace"

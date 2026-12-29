@@ -23,7 +23,7 @@
           font-size="28"
           font-weight="normal"
           text-anchor="start"
-          fill="#39FF14">Car Damage Detector</text>
+          fill="#39FF14">Car Damage Detection and Instance Segmentation</text>
     
     <text x="26" y="104"
           font-family="monospace"
