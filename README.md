@@ -2,7 +2,7 @@
   <img src="./assets/banner.svg" width="100%" alt="Retro developer profile banner"/>
 </div>
 
-<table width="100%">
+<table align="center" width="100%">
 <tr>
 <td width="25%" align="center" valign="middle">
 
